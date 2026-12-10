@@ -1,0 +1,11 @@
+# Kept out of Git per MANDATORY_PROJECT_REQUIREMENTS.md §5-6
+*.vrp
+data/
+NOTE.md
+logs/
+.venv/
+venv/
+__pycache__/
+*.pyc
+.streamlit/secrets.toml
+.env
